@@ -1,1 +1,1 @@
-MarSe V1.0 RC6 — correctif ciblé Settings EN, Documents EN, vérification des mises à jour avec version.json au format texte. Données locales et formats chiffrés inchangés. Version de test uniquement.
+MarSe V1.0 RC7 — correctif ciblé du libellé Documents au démarrage en anglais. Les données locales et formats chiffrés restent inchangés. Version de test uniquement : ne pas utiliser de vrais identifiants.
