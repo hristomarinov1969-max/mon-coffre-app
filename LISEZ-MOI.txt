@@ -1,1 +1,4 @@
-MarSe V1.0 RC7 — correctif ciblé du libellé Documents au démarrage en anglais. Les données locales et formats chiffrés restent inchangés. Version de test uniquement : ne pas utiliser de vrais identifiants.
+CANDIDAT DE TEST — NE PAS PUBLIER SUR LE DEPOT PRINCIPAL.
+Tester sur une origine distincte avec des donnees fictives.
+Sauvegardes RC7 .mcoffre et .mardocs a verifier avant publication.
+Sauvegarde des cartes a developper. Changement de mot de passe bloque. OCR selon navigateur. Aucun audit de securite.
