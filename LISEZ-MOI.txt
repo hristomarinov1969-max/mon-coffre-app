@@ -1,4 +1,3 @@
-CANDIDAT DE TEST — NE PAS PUBLIER SUR LE DEPOT PRINCIPAL.
-Tester sur une origine distincte avec des donnees fictives.
-Sauvegardes RC7 .mcoffre et .mardocs a verifier avant publication.
-Sauvegarde des cartes a developper. Changement de mot de passe bloque. OCR selon navigateur. Aucun audit de securite.
+MarSe V2.0 — candidat de migration RC7
+Déployer uniquement après sauvegardes chiffrées vérifiées et contrôle sur la branche marse-v2-test. Ne pas effacer le stockage ni désinstaller la PWA.
+Les données TEST restent séparées. Sauvegarde .marcards non validée sur appareil. Changement du mot de passe principal temporairement indisponible. OCR et ajout Wallet non intégrés. Application non auditée : cartes fictives uniquement.
